@@ -1,0 +1,26 @@
+{
+  "name": "date",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --public-url ./date/",
+    "deploy": "parcel build index.html --public-url ./date/ && gh-pages -d dist",
+    "deploy:gh-pages": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vlad567823/date.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vlad567823/date/issues"
+  },
+  "homepage":"https://Vlad567823.github.io/date/",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
