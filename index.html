@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Document</title>
-     <link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-     <div class="timer" id="timer-1">
-  <div class="field">
-    <span class="value" data-value="days">0</span>
-    <span class="label">Days</span>
+
+  <div class="timer" id="timer-1">
+    <div class="field">
+      <span class="value" data-value="days">00</span>
+      <span class="label">Days</span>
+    </div>
+
+    <div class="field">
+      <span class="value" data-value="hours">00</span>
+      <span class="label">Hours</span>
+    </div>
+
+    <div class="field">
+      <span class="value" data-value="mins">00</span>
+      <span class="label">Minutes</span>
+    </div>
+
+    <div class="field">
+      <span class="value" data-value="secs">00</span>
+      <span class="label">Seconds</span>
+    </div>
   </div>
 
-  <div class="field">
-    <span class="value" data-value="hours">00</span>
-    <span class="label">Hours</span>
-  </div>
-
-  <div class="field">
-    <span class="value" data-value="mins">00</span>
-    <span class="label">Minutes</span>
-  </div>
-
-  <div class="field">
-    <span class="value" data-value="secs">00</span>
-    <span class="label">Seconds</span>
-  </div>
-</div>
-<script type="module" src="./js/index.js"></script>
+  <script src="timer.js"></script>
+  <script type="module" src="index.js"></script>
 </body>
 </html>
