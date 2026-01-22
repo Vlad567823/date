@@ -19,8 +19,9 @@
   "bugs": {
     "url": "https://github.com/Vlad567823/date/issues"
   },
-  "homepage":"https://Vlad567823.github.io/date/",
+  "homepage": "https://Vlad567823.github.io/date/",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.16.3"
   }
 }
